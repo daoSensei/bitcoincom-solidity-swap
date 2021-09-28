@@ -28,7 +28,7 @@ contract("Token", ([owner, user1, user2, random]) => {
         token = await Token.new();
     });
 
-    describe.skip("Initial Variables", () => {
+    describe("Token Initial Values", () => {
 
         it("should have correct token name", async () => {
             const name = await token.name();
